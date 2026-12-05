@@ -1,0 +1,17 @@
+{
+  "title": "hardstop-patterns: regex patterns for detecting dangerous shell commands and credential file reads",
+  "upload_type": "software",
+  "description": "<p>hardstop-patterns is the data layer of Hardstop: 428 regex patterns for detecting dangerous shell commands and reads of credential files, with a JSON schema and a small Node.js API.</p><p>It is the single source of truth for Hardstop and can be reused by other pre-execution safety tools for AI agents.</p><p>First released as version 1.0.0 on 11 February 2026 (GitHub and npm). This record archives later versions.</p>",
+  "creators": [
+    {
+      "name": "Marinoni Moretto, Francesco",
+      "orcid": "0009-0004-0096-4712"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["AI agents", "AI safety", "fail-closed", "pre-execution", "command detection", "credential protection"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24857110", "relation": "isPartOf", "resource_type": "software", "scheme": "doi"}
+  ]
+}

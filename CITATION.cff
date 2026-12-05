@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use or refer to hardstop-patterns, please cite it as below."
+title: "hardstop-patterns: regex patterns for detecting dangerous shell commands and credential file reads"
+type: software
+authors:
+  - family-names: "Marinoni Moretto"
+    given-names: "Francesco"
+    orcid: "https://orcid.org/0009-0004-0096-4712"
+version: "1.0.3"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/frmoretto/hardstop-patterns"
+url: "https://github.com/frmoretto/hardstop-patterns"
+abstract: >-
+  hardstop-patterns is the data layer of Hardstop: 428 regex patterns for
+  detecting dangerous shell commands and reads of credential files, with a
+  JSON schema and a small Node.js API. It is the single source of truth for
+  Hardstop and can be reused by other pre-execution safety tools for AI
+  agents. First released as version 1.0.0 on 11 February 2026.
+keywords:
+  - AI agents
+  - AI safety
+  - fail-closed
+  - pre-execution
+  - command detection
+  - credential protection
+references:
+  - type: software
+    title: "Hardstop: pre-execution safety validation for AI coding agents"
+    authors:
+      - family-names: "Marinoni Moretto"
+        given-names: "Francesco"
+    doi: "10.5281/zenodo.24857110"
