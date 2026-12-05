@@ -7,6 +7,9 @@ All notable changes to hardstop-patterns will be documented in this file.
 ### Added
 - **Citation metadata:** `CITATION.cff` and `.zenodo.json`, so that each GitHub release is archived on Zenodo with a DOI. No change to patterns or API.
 
+### Changed
+- **LICENSE, package.json:** Author and copyright holder set to Francesco Marinoni Moretto.
+
 ---
 
 ## [1.0.2] - 2026-02-14
